@@ -1,5 +1,5 @@
 {
-  "name": "github-repos-manager-mcp",
+  "name": "@iflow-mcp/github-repos-manager-mcp",
   "version": "1.2.2",
   "description": "Model Context Protocol (MCP) server that enables your MCP client (e.g., Claude Desktop, Cline, Roo Code, Cursor, Windsurf, etc.) to interact with GitHub repositories using your GitHub personal access token.",
   "main": "server.cjs",
